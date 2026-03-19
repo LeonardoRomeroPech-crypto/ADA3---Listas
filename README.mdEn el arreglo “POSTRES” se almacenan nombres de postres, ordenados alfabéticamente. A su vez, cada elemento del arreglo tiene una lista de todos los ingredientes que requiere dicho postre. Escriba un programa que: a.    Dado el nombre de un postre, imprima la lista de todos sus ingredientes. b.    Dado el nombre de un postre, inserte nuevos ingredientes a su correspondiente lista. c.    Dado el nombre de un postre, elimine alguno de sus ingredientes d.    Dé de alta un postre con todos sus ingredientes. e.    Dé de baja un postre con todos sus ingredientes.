@@ -1,0 +1,7 @@
+En el arreglo “POSTRES” se almacenan nombres de postres, ordenados alfabéticamente. A su vez, cada elemento del arreglo tiene una lista de todos los ingredientes que requiere dicho postre.
+Escriba un programa que:
+a.    Dado el nombre de un postre, imprima la lista de todos sus ingredientes.
+b.    Dado el nombre de un postre, inserte nuevos ingredientes a su correspondiente lista.
+c.    Dado el nombre de un postre, elimine alguno de sus ingredientes
+d.    Dé de alta un postre con todos sus ingredientes.
+e.    Dé de baja un postre con todos sus ingredientes.
